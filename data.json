@@ -19,6 +19,16 @@
       "timestamp": "2025-08-18 05:23:37",
       "status": "UP",
       "response_time": 580
+    },
+    {
+      "timestamp": "2025-08-18 05:27:37",
+      "status": "UP",
+      "response_time": 451
+    },
+    {
+      "timestamp": "2025-08-18 05:31:38",
+      "status": "UP",
+      "response_time": 377
     }
   ],
   "https://pricebtceth.onrender.com": [
@@ -41,6 +51,16 @@
       "timestamp": "2025-08-18 05:23:37",
       "status": "UP",
       "response_time": 120
+    },
+    {
+      "timestamp": "2025-08-18 05:27:38",
+      "status": "UP",
+      "response_time": 105
+    },
+    {
+      "timestamp": "2025-08-18 05:31:38",
+      "status": "UP",
+      "response_time": 93
     }
   ],
   "https://expensepro-1.onrender.com": [
@@ -63,6 +83,16 @@
       "timestamp": "2025-08-18 05:23:37",
       "status": "UP",
       "response_time": 135
+    },
+    {
+      "timestamp": "2025-08-18 05:27:38",
+      "status": "UP",
+      "response_time": 88
+    },
+    {
+      "timestamp": "2025-08-18 05:31:38",
+      "status": "UP",
+      "response_time": 189
     }
   ],
   "https://expensepro-wabu.onrender.com": [
@@ -85,6 +115,16 @@
       "timestamp": "2025-08-18 05:23:37",
       "status": "Warning",
       "response_time": 94
+    },
+    {
+      "timestamp": "2025-08-18 05:27:38",
+      "status": "Warning",
+      "response_time": 128
+    },
+    {
+      "timestamp": "2025-08-18 05:31:39",
+      "status": "Warning",
+      "response_time": 88
     }
   ]
 }

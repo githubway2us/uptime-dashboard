@@ -29,6 +29,46 @@
       "timestamp": "2025-08-18 05:31:38",
       "status": "UP",
       "response_time": 377
+    },
+    {
+      "timestamp": "2025-08-18 05:35:39",
+      "status": "UP",
+      "response_time": 321
+    },
+    {
+      "timestamp": "2025-08-18 05:39:40",
+      "status": "UP",
+      "response_time": 499
+    },
+    {
+      "timestamp": "2025-08-18 12:46:02",
+      "status": "UP",
+      "response_time": 546
+    },
+    {
+      "timestamp": "2025-08-18 12:50:03",
+      "status": "UP",
+      "response_time": 792
+    },
+    {
+      "timestamp": "2025-08-18 13:04:47",
+      "status": "UP",
+      "response_time": 608
+    },
+    {
+      "timestamp": "2025-08-18 13:13:04",
+      "status": "UP",
+      "response_time": 399
+    },
+    {
+      "timestamp": "2025-08-18 13:13:05",
+      "status": "UP",
+      "response_time": 491
+    },
+    {
+      "timestamp": "2025-08-18 13:18:06",
+      "status": "UP",
+      "response_time": 603
     }
   ],
   "https://pricebtceth.onrender.com": [
@@ -61,6 +101,41 @@
       "timestamp": "2025-08-18 05:31:38",
       "status": "UP",
       "response_time": 93
+    },
+    {
+      "timestamp": "2025-08-18 05:35:39",
+      "status": "UP",
+      "response_time": 104
+    },
+    {
+      "timestamp": "2025-08-18 05:39:40",
+      "status": "UP",
+      "response_time": 108
+    },
+    {
+      "timestamp": "2025-08-18 12:46:02",
+      "status": "UP",
+      "response_time": 88
+    },
+    {
+      "timestamp": "2025-08-18 12:50:04",
+      "status": "UP",
+      "response_time": 150
+    },
+    {
+      "timestamp": "2025-08-18 13:04:47",
+      "status": "UP",
+      "response_time": 98
+    },
+    {
+      "timestamp": "2025-08-18 13:13:05",
+      "status": "UP",
+      "response_time": 142
+    },
+    {
+      "timestamp": "2025-08-18 13:18:06",
+      "status": "UP",
+      "response_time": 158
     }
   ],
   "https://expensepro-1.onrender.com": [
@@ -93,6 +168,41 @@
       "timestamp": "2025-08-18 05:31:38",
       "status": "UP",
       "response_time": 189
+    },
+    {
+      "timestamp": "2025-08-18 05:35:39",
+      "status": "UP",
+      "response_time": 105
+    },
+    {
+      "timestamp": "2025-08-18 05:39:40",
+      "status": "UP",
+      "response_time": 93
+    },
+    {
+      "timestamp": "2025-08-18 12:46:02",
+      "status": "UP",
+      "response_time": 149
+    },
+    {
+      "timestamp": "2025-08-18 12:50:04",
+      "status": "UP",
+      "response_time": 148
+    },
+    {
+      "timestamp": "2025-08-18 13:04:47",
+      "status": "UP",
+      "response_time": 137
+    },
+    {
+      "timestamp": "2025-08-18 13:13:05",
+      "status": "UP",
+      "response_time": 114
+    },
+    {
+      "timestamp": "2025-08-18 13:18:06",
+      "status": "UP",
+      "response_time": 161
     }
   ],
   "https://expensepro-wabu.onrender.com": [
@@ -125,6 +235,97 @@
       "timestamp": "2025-08-18 05:31:39",
       "status": "Warning",
       "response_time": 88
+    },
+    {
+      "timestamp": "2025-08-18 05:35:39",
+      "status": "Warning",
+      "response_time": 89
+    },
+    {
+      "timestamp": "2025-08-18 05:39:40",
+      "status": "Warning",
+      "response_time": 115
+    },
+    {
+      "timestamp": "2025-08-18 12:46:03",
+      "status": "Warning",
+      "response_time": 157
+    },
+    {
+      "timestamp": "2025-08-18 12:50:04",
+      "status": "Warning",
+      "response_time": 161
+    },
+    {
+      "timestamp": "2025-08-18 13:05:23",
+      "status": "Fail",
+      "response_time": null
+    },
+    {
+      "timestamp": "2025-08-18 13:13:05",
+      "status": "Warning (404)",
+      "response_time": 178
+    },
+    {
+      "timestamp": "2025-08-18 13:18:07",
+      "status": "Warning (404)",
+      "response_time": 152
+    }
+  ],
+  "https://pos-rrim.onrender.com/": [
+    {
+      "timestamp": "2025-08-18 12:50:04",
+      "status": "UP",
+      "response_time": 153
+    },
+    {
+      "timestamp": "2025-08-18 13:05:23",
+      "status": "UP",
+      "response_time": 97
+    },
+    {
+      "timestamp": "2025-08-18 13:13:05",
+      "status": "UP",
+      "response_time": 93
+    },
+    {
+      "timestamp": "2025-08-18 13:18:07",
+      "status": "UP",
+      "response_time": 103
+    }
+  ],
+  "https://pos-rrim.onrender.com": [
+    {
+      "timestamp": "2025-08-18 13:05:23",
+      "status": "UP",
+      "response_time": 109
+    },
+    {
+      "timestamp": "2025-08-18 13:13:05",
+      "status": "UP",
+      "response_time": 91
+    },
+    {
+      "timestamp": "2025-08-18 13:18:07",
+      "status": "UP",
+      "response_time": 148
+    }
+  ],
+  "https://uptime-dashboard-746l.onrender.com": [
+    {
+      "timestamp": "2025-08-18 13:05:24",
+      "status": "UP",
+      "response_time": 147
+    },
+    {
+      "timestamp": "2025-08-18 13:13:05",
+      "status": "UP",
+      "response_time": 147
+    },
+    {
+      "timestamp": "2025-08-18 13:18:07",
+      "status": "UP",
+      "response_time": 343
     }
   ]
 }
